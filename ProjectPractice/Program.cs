@@ -4,6 +4,9 @@
     {        
         static void Main(string[] args)
         {
+            //Datatype datatype = new Datatype();
+            //datatype.PDatatypeFun();
+            //datatype.DDatatypeFun();
 
             // Create an instance of the SimpleIntrest class and call its methods
             //SimpleIntrest s = new SimpleIntrest();
@@ -17,8 +20,8 @@
             //p.sub();
             //p.mul();
             //p.div();
-            ReverseString rs = new ReverseString();
-            rs.RevString("Mayur".ToCharArray());
+            // ReverseString rs = new ReverseString();
+            //rs.RevString("Mayur".ToCharArray());
 
 
 
