@@ -4,6 +4,17 @@
     {        
         static void Main(string[] args)
         {
+            Array_Insert_Element aie = new Array_Insert_Element();
+            aie.InsertElement();
+
+
+            
+            //SumOfDigit sod = new SumOfDigit();
+            //sod.SumOfDigits();
+
+            //DateDiff df = new DateDiff();
+            //df.DateDifference();
+
             //Datatype datatype = new Datatype();
             //datatype.PDatatypeFun();
             //datatype.DDatatypeFun();
